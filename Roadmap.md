@@ -12,7 +12,7 @@ probe, the RTL rules, the title-identity rule — is in
 Item numbers are never renumbered or reused, so `#43` means the same thing in
 a commit message, a pull request and here.
 
-Last reconciled: **2026-10-21**, on `v1.9.10+58`, the stable release (main at `24b9a83`).
+Last reconciled: **2026-10-22**, on `v1.9.10+58`, the stable release (main at `2cf48b3`).
 
 ---
 
@@ -22,18 +22,15 @@ Last reconciled: **2026-10-21**, on `v1.9.10+58`, the stable release (main at `2
   Simkl client ID in Settings; nothing is shipped for everyone to share. Each
   still needs one real approval in the browser: Dropbox's pasted code, and
   Simkl's PIN.
-- **Anime catalog.** AniList has switched its API off for now: every request
-  answers 403, "temporarily disabled due to severe stability issues". Browse,
-  search, details and episode titles all come from AniList, so the anime tab is
-  empty until it returns; the page now says so. Kitsu answers and could serve as
-  a fallback. That would be a decision to take, not a fix.
+- **Anime while AniList is down.** AniList answers 403 for now, so the anime tab
+  falls back to Kitsu: lists, search, details, episode titles, and stream sources
+  through Kitsu's AniList mapping. Check it on a device. Kitsu's titles and
+  genres differ from AniList's, and a show Kitsu does not map gets only its
+  title-based sources.
 - **Anime episode names.** AniList gives a title per episode only for shows it
   links to a legal streaming service (commonly Crunchyroll), which is most of
   the catalog; the rest show "EP N". No key is involved. A show AniList does list
   with episode titles that shows "EP N" here is a bug: send the show and episode.
-- **Revoke the old Wyzie key.** The shared key the app used to ship stays in git
-  history, and anyone can read it there. Revoke it on Wyzie's dashboard if it
-  allows. The app no longer uses it, so revoking it does not break anything.
 
 ---
 
